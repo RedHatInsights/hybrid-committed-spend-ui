@@ -70,7 +70,7 @@
     "@patternfly/react-icons": "6.6.1",
     "@patternfly/react-table": "6.6.2",
     "@patternfly/react-tokens": "6.6.1",
-    "@redhat-cloud-services/frontend-components": "^7.10.15",
+    "@redhat-cloud-services/frontend-components": "^7.11.1",
     "@redhat-cloud-services/frontend-components-notifications": "^6.11.16",
     "@redhat-cloud-services/frontend-components-utilities": "^7.5.11",
     "@reduxjs/toolkit": "^2.16.0",
