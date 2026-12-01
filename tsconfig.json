@@ -13,12 +13,12 @@
     "resolveJsonModule": true,
     "skipLibCheck": true,
     "sourceMap": true,
-    "target": "esnext",
+    "target": "esnext"
   },
   "include": [
-    "./src/**/*.ts*",
+    "./src/**/*.ts*"
   ],
   "exclude": [
-    "./src/**/*.test.ts*",
+    "./src/**/*.test.ts*"
   ]
 }
