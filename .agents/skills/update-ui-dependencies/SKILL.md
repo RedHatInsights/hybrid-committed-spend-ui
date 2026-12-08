@@ -203,7 +203,11 @@ EOF
 gh auth switch --user "$PREV_GH_USER"
 ```
 
-Always switch back to `$PREV_GH_USER` even if push or `gh pr create` fails (use a `trap` or an explicit final switch). Return the PR URL in the summary.
+Always switch back to `$PREV_GH_USER` even if push or `gh pr create` fails (use a `trap` or an explicit final switch).
+
+**After a successful `gh pr create`, capture and surface the PR URL** (the command prints it; also available via `gh pr list --repo RedHatInsights/hybrid-committed-spend-ui --head dependencies --json url -q '.[0].url'`). Include it in the summary under `### PR`, and **end your final message with this last line** (bold, clickable URL, nothing after it), for example:
+
+**PR: https://github.com/RedHatInsights/hybrid-committed-spend-ui/pull/1234**
 
 ## Failure and pinning policy
 
@@ -256,7 +260,7 @@ End with a summary like:
 - [ ] gh user restored
 
 ### PR
-- <url>
+- https://github.com/RedHatInsights/hybrid-committed-spend-ui/pull/NNNN
 
 ### Blockers / follow-ups
 - …
